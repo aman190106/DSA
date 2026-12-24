@@ -1,18 +1,15 @@
 #include <iostream>
 using namespace std;
-int solve(int n,int i){
-     if(i==n){
-        return 0;
-    }
-    
-    cout<<i;
-    i=i*i;
-    solve(n,i);
+
+
+void name(int i){
+     if(i==0){
+        return;
+     }
+     cout<<"my name is aman "<<endl;
+     name(i-1);
+
 }
 int main(){
-    int n;
-    cout<<"enter the value of n";
-    cin>>n;
-    solve(n,1);
-    return 0;
+    name(5);
 }
